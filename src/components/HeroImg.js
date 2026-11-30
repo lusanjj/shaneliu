@@ -11,7 +11,7 @@ const Heroimg = () => {
       </div>
       <div className="content">
         <p>HI, I'M SHANE LIU.</p>
-        <h1>Software Developer.</h1>
+        <h1>Software Developer Engineer.</h1>
         <div>
           <Link to="/resume" className="btn">
             Resume
