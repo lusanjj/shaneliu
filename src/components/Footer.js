@@ -1,6 +1,6 @@
 import "./FooterStyles.css";
-import ins from "../assets/ins.png"
-import wechat from "../assets/wechat.jpg"
+import ins from "../assets/Placeholder.png"
+import wechat from "../assets/Placeholder.png"
 import React from "react";
 import { FaGithub,  FaInstagram,  FaLinkedin,  FaMailBulk,  FaSchool, FaWeixin } from "react-icons/fa";
 const Footer = () => {

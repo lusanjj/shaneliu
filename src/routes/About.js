@@ -7,7 +7,7 @@ import AboutContent from '../components/AboutContent';
 const About = () => {
   return <div>
     <Navbar/>
-    <HeroImg2 heading="ABOUT ME." text="Shane is a Software Developer."/>
+    <HeroImg2 heading="ABOUT ME." text="Shane is a Software Development Engineer."/>
     <AboutContent/>
     <Footer/>
   </div>

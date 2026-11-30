@@ -1,6 +1,6 @@
 import pro1 from "../assets/personalWeb.png";
 import pro2 from "../assets/memoriesProject.png";
-import pro3 from "../assets/projects.png";
+import pro3 from "../assets/catIdProject.png";
 
 const ProjectCardData = [
   {
@@ -19,10 +19,10 @@ const ProjectCardData = [
   },
   {
     imgsrc: pro3,
-    title: "xxx project xxx",
-    text: "xxx description xxx",
-    view: "https://github.com/lusanjj/xinliu/blob/main/unavailable.md",
-    source: "https://github.com/lusanjj/xinliu/blob/main/unavailable.md",
+    title: "Animal Identification Website",
+    text: "An animal identification website that has images of animals and breed information. Also allows users to connect with the owner if the animal is lost. ",
+    view: "https://yinyuanbao.netlify.app/",
+    source: "https://github.com/lusanjj/petId",
   },
 ];
 

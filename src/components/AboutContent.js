@@ -1,11 +1,11 @@
 import "./AboutContentStyle.css";
 import React from "react";
-import xin from "../assets/xin.jpg";
+import Shane from "../assets/Shane.jpg";
 
 const AboutContent = () => {
   return (
     <section className="about">
-      <img src={xin} className="img" alt="xin" />
+      <img src={Shane} className="img" alt="xin" />
 
       <h1 className="name">Shane Liu</h1>
 
